@@ -10,7 +10,7 @@ func _setup() -> void:
 	sprite.texture = texture
 	_setup_options_menu({
 	"entra": func(): print("sono entrato al castello "),
-	"combatti ": func(): print("stai combattendo il re matto"),
+	"combatti ": func(): GameManager.set_state(GameConstants.GameState.BATTLE),
 	"esci": func(): print("sono uscito dal castello "),
 	"blabblo": func(): print("questa è la funzione nuova")
 })
