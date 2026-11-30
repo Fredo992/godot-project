@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://duqa7fvbhs2p8"]
+
+[ext_resource type="Script" uid="uid://cxfl1wbtmmnfo" path="res://game logic/gameplay loop/main.gd" id="1_twqvu"]
+
+[node name="Main" type="Node2D" unique_id=1737802513]
+script = ExtResource("1_twqvu")

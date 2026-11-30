@@ -19,6 +19,7 @@ var resource_cache: Dictionary[String, Resource] = {}
 
 func _ready():
 	_load_folders(ROOT)
+	print()
 
 
 func _get_resource(folder_name_key: String, file_name_key: String, expected_extention: String = "none") -> Resource:

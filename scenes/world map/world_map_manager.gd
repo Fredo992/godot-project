@@ -13,7 +13,7 @@ func _ready() -> void:
 		var screen_width = get_viewport().get_visible_rect().size.x
 		var total_map_height = screen_heigth * visible_rows
 		var map_generator = MapGenerator.new(total_map_height, screen_width)
-		GameManager._save_map_cache(map_generator._generate_map())
+		GameManager.save_map_cache(map_generator._generate_map())
 
 	for node: MapObject in GameManager.map_cache:
 		if not node.request_menu_open.is_connected(_on_menu_requested):
@@ -51,4 +51,4 @@ func _on_button_pressed_roaster():
 	for node in GameManager.map_cache:
 		if node.get_parent():
 			node.get_parent().remove_child(node) 
-	GameManager._change_scene(AssetLoader._get_file("inventory", "roaster.tscn", "tscn"))
+	GameManager.set_state(GameConstants.GameState.ROASTER)

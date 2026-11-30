@@ -50,3 +50,11 @@ enum StatName{
 	JP_COST,
 	AMOUNT
 }
+
+enum GameState{
+	MENU,
+	ROASTER,
+	WORLD_MAP,
+	BATTLE,
+	SHOP
+}
